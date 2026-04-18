@@ -1,0 +1,15 @@
+{
+  "name": "Elite Bihar Board Academy",
+  "description": "Premium educational platform for Class 12 PCM, Hindi, and English (Bihar Board). Features structured notes, videos, and tests.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Firebase",
+    "Real-time Chat",
+    "LMS",
+    "Online Exams",
+    "Institute Management"
+  ]
+}
